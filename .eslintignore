@@ -1,0 +1,8 @@
+# Config files (não devem passar por type-aware lint)
+tailwind.config.ts
+postcss.config.js
+vite.config.ts
+
+# Build / deps
+node_modules
+dist
